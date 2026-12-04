@@ -41,6 +41,7 @@ export const processPages: ProcessPage[] = [
   { text: 'Заполнение дискографии лотов', link: '/overview/release-link', path: 'overview/release-link.md', status: '⚪' },
   { text: 'Блокировка дискографии', link: '/overview/disco-blocks', path: 'overview/disco-blocks.md', status: '⚪' },
   { text: 'Перенос товаров с Ozon', link: '/overview/ozon-import', path: 'overview/ozon-import.md', status: '⚪' },
+  { text: 'Возвраты товара', link: '/overview/returns', path: 'overview/returns.md', status: '⚪' },
 ]
 
 /** Сопоставление relativePath → номер страницы (1-based) для темы. */

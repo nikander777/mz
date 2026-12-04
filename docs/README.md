@@ -28,6 +28,7 @@ npm run docs:build    # статическая сборка в docs/.vitepress/d
 - [`index.md`](overview/index.md) — о площадке + список разделов
 - Постранично: `auth`, `discography`, `marketplace`, `product`, `cart-checkout`, `orders` (включая отмену отдельной позиции), `buyer-account`, `seller-account`, `messages`, `reviews`, `news`
 - [`promo-codes.md`](overview/promo-codes.md) — промокоды продавцов: создание в админке, применение покупателем, выбор товара, деньги, аналитика, сценарии тестирования
+- [`returns.md`](overview/returns.md) — возвраты товара: возврат vs спор vs отмена, сроки 7/14 дней, Б/У, кто решает, обратная посылка СДЭК, деньги, уведомления, действия поддержки, сценарии тестирования
 
 ## processes/ (Техническая документация — «что где вызывается»)
 
@@ -36,6 +37,7 @@ npm run docs:build    # статическая сборка в docs/.vitepress/d
 - [`checkout.md`](processes/checkout.md) — оформление заказа + корзина (P0)
 - [`payments-moneta.md`](processes/payments-moneta.md) — платежи Moneta (P0)
 - [`promo-codes.md`](processes/promo-codes.md) — промокоды продавцов и отмена позиции заказа: таблицы, модель денег, эндпоинты, права, возвраты, выкатка (P0)
+- [`returns.md`](processes/returns.md) — возвраты товара: `order_returns`, статусы, `ReturnService`/`ReturnEligibilityService`/`ReturnShipmentService`, эндпоинты, задачи, события и уведомления, сбои (P0)
 - `auth`, `catalog-search`, `cart-wishlist`, `delivery`, `reviews`, `seller-listing`, `operations`
 
 ## architecture/
