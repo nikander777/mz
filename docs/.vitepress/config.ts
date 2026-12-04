@@ -36,6 +36,15 @@ export default withMermaid(
           ],
         },
         {
+          text: 'Редизайн',
+          collapsed: true,
+          items: [
+            { text: 'Переход на новую айдентику', link: '/redesign/' },
+            { text: 'Журнал отличий от макета', link: '/redesign/deviations' },
+            { text: 'Бэклог: новое из макетов', link: '/redesign/backlog' },
+          ],
+        },
+        {
           text: 'Процессы',
           collapsed: false,
           // Нумерация 1, 2, 3… и статус-кружок добавляются автоматически из processes.ts.
