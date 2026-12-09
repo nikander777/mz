@@ -39,6 +39,7 @@ export default withMermaid(
           text: 'Редизайн',
           collapsed: true,
           items: [
+            { text: 'Редизайн коротко', link: '/redesign/summary' },
             { text: 'Переход на новую айдентику', link: '/redesign/' },
             { text: 'Журнал отличий от макета', link: '/redesign/deviations' },
             { text: 'Бэклог: новое из макетов', link: '/redesign/backlog' },
