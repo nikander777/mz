@@ -95,6 +95,10 @@ x-laravel-env: &laravel-env
   SMS_PROVIDER: ${SMS_PROVIDER}
   SMS4B_TOKEN: ${SMS4B_TOKEN}
   SMS4B_SENDER: ${SMS4B_SENDER}
+  # Защита от SMS-накрутки (main: SmsAbuseGuard). Пустой ключ сервера SmartCaptcha — капча выключена.
+  SMS_GLOBAL_HOURLY_LIMIT: ${SMS_GLOBAL_HOURLY_LIMIT:-50}
+  SMARTCAPTCHA_CLIENT_KEY: ${SMARTCAPTCHA_CLIENT_KEY:-}
+  SMARTCAPTCHA_SERVER_KEY: ${SMARTCAPTCHA_SERVER_KEY:-}
   # SMTP (mail.netangels.ru) — main кладёт email-уведомления в очередь;
   # фактическая отправка идёт из main-queue на VM-2 (тот же образ, тот же env).
   MAIL_MAILER: ${MAIL_MAILER:-smtp}
